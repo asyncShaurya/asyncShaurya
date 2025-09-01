@@ -1,41 +1,48 @@
-## Profile insights
-The profile tagline positions Shaurya Singh as a coder actively building a footprint in tech, which pairs well with concise, skills-forward messaging in the README.  Repositories indicate hands-on work with React, Tailwind, Express, MongoDB, and AI integrations (Gemini API), suggesting a strong MERN and chatbot focus.  At the time of review, the profile shows 4 followers and 5 following, which can be omitted from the README and instead highlighted through project depth and clarity.[1]
+# Hi there, I’m Shaurya Singh 👋  
+**A coder forging his way in the tech world with a passion for real-time apps, AI, and the MERN stack.**
 
-## README
-# Hi there 👋[1]
+---
 
-A coder striving to carve out his place in the tech world.[1]
-Focused on real-time apps, AI chatbots, and modern web tooling on the MERN stack.[1]
+##  My Journey & Focus  
+- Building **fast**, **responsible**, and **responsive** web experiences using **React**, **Tailwind CSS**, **Express**, and **MongoDB**.  
+- Integrating AI (via the **Gemini API**) to bring chatbots and resume analysis tools to life.  
+- Prioritizing **end-to-end features**—secure authentication, real-time messaging, and clean, usable UI.
 
-### What drives this work
-- Building fast, usable, and secure web experiences with React, Tailwind, Express, and MongoDB.[1]
-- Exploring AI-assisted user journeys with Gemini-powered chat experiences.[1]
-- Shipping end-to-end features with pragmatic authentication, real-time messaging, and clean UI systems.[1]
+---
 
-### Tech stack
-- Frontend: React.js, Tailwind CSS.[1]
-- Backend: Node.js, Express.js.[1]
-- Database: MongoDB.[1]
-- Auth and real-time: JWT, one-on-one messaging, and instant updates.[1]
-- AI: Gemini API integration for conversational features.[1]
+##  Tech Stack  
+| Frontend             | Backend              | Database    | AI & Messaging              |
+|----------------------|----------------------|-------------|-----------------------------|
+| React.js, Tailwind   | Node.js, Express.js  | MongoDB     | Gemini API, JWT, WebSockets |
 
-### Project highlights
-- chat_app — Full-stack real-time chat app with React, Tailwind, Express, MongoDB, JWT auth, and instant one-on-one messaging.[1]
-- chatlet — AI-powered chatbot using React and Tailwind with Gemini API for interactive conversations.[1]
-- ai-recruitr — React-powered resume analyzer with AI.[1]
-- textura — Repository listed on profile (details forthcoming).[1]
-- journal — Repository listed on profile (details forthcoming).[1]
-- localrepo — Repository listed on profile (details forthcoming).[1]
+---
 
-### Current focus
-- Refining real-time messaging UX, reliability, and auth flows across MERN projects.[1]
-- Improving AI assistant capabilities and prompt design for helpful, responsive interactions.[1]
+##  Featured Projects  
 
-### Collaboration
-- Open to collaborating on real-time apps, AI chatbots, and MERN stack tooling.[1]
-- Issues and Discussions are welcome on repositories to propose features or fixes.[1]
+- **ai-recruitr** — A React-powered resume analyzer harnessing AI to streamline recruitment workflows. Updated Sept 1, 2025.  
+- **chat_app** — A sleek, full-stack, real-time chat application with React, Tailwind, Express, MongoDB, and JWT-based one-on-one messaging. Updated June 26, 2025.  
+- **chatlet** — An AI chatbot built using React and Tailwind, powered by the Gemini API for real-time intelligent conversations. Updated June 21, 2025.
+- **textura** — A JavaScript project in progress, reflecting ongoing experimentation and creativity. Updated June 28, 2025.
+- **journal** — A TypeScript-based repository for journaling or note-taking. Updated June 28, 2025.
+- **cpp_programming**, **javascript**, **c_programming** — Repositories showcasing your growth and practice in C++, JavaScript, and C. Updated mid-2025.
+- **zerodha_page**, **first_app**, **counter_app**, **localrepo** — Mini-projects and practice builds in HTML, JavaScript, and basic UI. Updated mid-2025.
 
-### Quick snapshot
-- Public work centered on chat systems, AI integrations, and modern frontend styling.[1]
-- Clear emphasis on practical, end-to-end product features over boilerplate.[1]
+---
 
+##  Where I’m Headed  
+- Enhancing **UX flows**, **auth resilience**, and **real-time communication reliability** across my MERN-based projects.  
+- Refining **AI assistant behavior** through better prompt engineering and conversational design.
+
+---
+
+##  Let's Collaborate  
+- Always open to collaboration on real-time apps, AI chatbots, or MERN stack tools.  
+- Feel free to drop ideas via **Issues** or **Discussions** on any project—I welcome feature ideas, improvements, or feedback!
+
+---
+
+##  Quick Snapshot  
+- Strong foundation in **chat systems**, **AI integrations**, and **modern frontend styling**.  
+- Focused on crafting **pragmatic, full-stack, user-facing** applications over boilerplate.
+
+Thanks for stopping by—let’s build something great together!  
